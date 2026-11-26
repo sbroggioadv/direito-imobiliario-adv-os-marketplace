@@ -1,6 +1,6 @@
 ---
 name: tutelas-imobiliarias
-description: Tutela provisória com escopo imobiliário — urgência (CPC 300) e evidência (CPC 311), antecipada ou cautelar, incidental ou antecedente. Use quando o advogado precisar de "liminar" num caso de imóvel: sustar leilão/consolidação de alienação fiduciária, bloquear registro/averbação, reintegração liminar de posse, imissão urgente, suspender despejo, obstar alienação (indisponibilidade), garantir a coisa até a sentença, ou pedir tutela de evidência para acelerar.
+description: Tutela provisória com escopo imobiliário — urgência (CPC 300) e evidência (CPC 311), antecipada ou cautelar, incidental ou antecedente. Use quando o advogado precisar de "liminar" num caso de imóvel — sustar leilão/consolidação de alienação fiduciária, bloquear registro/averbação, reintegração liminar de posse, imissão urgente, suspender despejo, obstar alienação (indisponibilidade), garantir a coisa até a sentença, ou pedir tutela de evidência para acelerar.
 ---
 
 # Tutelas provisórias no imobiliário

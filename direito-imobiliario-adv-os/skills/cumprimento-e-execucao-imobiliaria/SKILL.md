@@ -1,6 +1,6 @@
 ---
 name: cumprimento-e-execucao-imobiliaria
-description: Fase de satisfação no imobiliário — cumprimento de sentença (obrigação de fazer/entregar/quantia) e execução de título extrajudicial imobiliário. Use quando o advogado precisar "executar o que ganhou" num caso de imóvel: outorga forçada de escritura, imissão/reintegração na posse por mandado, execução de aluguéis e encargos, cobrança de cotas condominiais, honrar título executivo (promessa com 2 testemunhas), ou dúvidas sobre como transformar a sentença/contrato imobiliário em resultado prático.
+description: Fase de satisfação no imobiliário — cumprimento de sentença (obrigação de fazer/entregar/quantia) e execução de título extrajudicial imobiliário. Use quando o advogado precisar "executar o que ganhou" num caso de imóvel — outorga forçada de escritura, imissão/reintegração na posse por mandado, execução de aluguéis e encargos, cobrança de cotas condominiais, honrar título executivo (promessa com 2 testemunhas), ou dúvidas sobre como transformar a sentença/contrato imobiliário em resultado prático.
 ---
 
 # Cumprimento e execução imobiliária
